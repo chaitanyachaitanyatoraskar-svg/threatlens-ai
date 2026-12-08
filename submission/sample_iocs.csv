@@ -1,0 +1,14 @@
+indicator,type,description,context
+192[.]0[.]2[.]1,ipv4,RFC 5737 TEST-NET-1 Documentation IPv4,Perimeter Firewall Inbound Probe
+198.51.100.45,ipv4,RFC 5737 TEST-NET-2 Documentation IPv4,Suspicious SSH Brute-Force Telemetry
+203.0.113.195,ipv4,RFC 5737 TEST-NET-3 Documentation IPv4,Outbound Beaconing Telemetry
+2001:0db8:85a3:0000:0000:8a2e:0370:7334,ipv6,RFC 3849 Documentation IPv6 Address,IPv6 Network Access Log
+evil[.]example[.]com,domain,Defanged RFC 2606 Example Domain,DNS Sinkhole Query Alert
+c2-beacon[.]example[.]org,domain,Defanged Example Domain,Simulated Command-and-Control Domain
+hxxps://malicious[.]example[.]net/payload.bin,url,Defanged HTTPS Malicious Dropper URL,Web Proxy Log Inspection
+hxxp://phishing-lure[.]example[.]com/login.php,url,Defanged HTTP Credential Harvesting URL,Phishing Email Gateway Alert
+44d88612fea8a8f36de82e1278abb02f,md5,EICAR Standard Antivirus Test File MD5 Hash,EDR Suspicious Process Artifact
+3395856ce81f2b7382dee72602f798b642f14140,sha1,EICAR Standard Antivirus Test File SHA-1 Hash,Endpoint File Creation Event
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,sha256,EICAR Standard Antivirus Test File SHA-256 Hash,SIEM Binary Execution Alert
+d41d8cd98f00b204e9800998ecf8427e,md5,Empty String MD5 Hash,Baseline Cryptographic Verification
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,sha256,Empty String SHA-256 Hash,Baseline Cryptographic Verification
